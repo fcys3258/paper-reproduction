@@ -1,0 +1,23 @@
+# Requirements for reproducing "Attention Is All You Need"
+# Core
+torch>=2.0.0
+numpy>=1.24.0
+
+# Data processing
+torchtext>=0.15.0
+sacrebleu>=2.3.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Optional: for full WMT 2014 reproduction
+# sentencepiece>=0.1.99
+# subword-nmt>=0.3.8
+
+# Notes:
+# - The paper used TensorFlow 1.x (tensor2tensor). We use PyTorch 2.x.
+# - For full reproduction of Table 2 BLEU scores, you need:
+#   * WMT 2014 EN-DE dataset (~2GB)
+#   * 8 NVIDIA P100 GPUs (or 1-2 A100 with gradient accumulation)
+#   * ~12 hours training time (base model)
+# - The copy task verification requires only CPU and ~30 seconds

@@ -1,0 +1,16 @@
+{
+  "eval_id": 2,
+  "eval_name": "broken-code",
+  "prompt": "我下载了这篇论文 https://arxiv.org/abs/2010.08895 (Fourier Neural Operator) 的官方代码，但在我的机器上跑不起来，报了一堆环境错误。我熟悉PyTorch但对谱方法不太懂。我想复现Figure 3（不同分辨率的误差对比图）和Table 1（Burgers方程的relative L2 error）。请帮我一步步诊断问题并复现结果。",
+  "assertions": [
+    {"text": "paper_analysis.md mentions 'Fourier Neural Operator' or 'FNO'", "pattern": "Fourier Neural Operator|FNO"},
+    {"text": "paper_analysis.md mentions 'Burgers' equation as a test case", "pattern": "Burgers"},
+    {"text": "reproduction_plan.md addresses Figure 3 and Table 1 as specific reproduction targets", "pattern": "Figure\\s*3|Fig\\.\\s*3|Table\\s*1|图\\s*3|表\\s*1"},
+    {"text": "Output addresses the broken code / environment diagnosis", "pattern": "environment|环境|dependency|依赖|debug|诊断|fix|修复"},
+    {"text": "Output explains spectral/Fourier concepts since user said they don't understand them", "pattern": "Fourier|谱|spectral|频域|frequency"},
+    {"text": "reproduction_plan.md has a structured breakdown into units or phases", "pattern": "Unit \\d|Phase \\d|步骤\\s*\\d|阶段\\s*\\d|\\d+\\.\\s|\\|.*\\|.*\\|"},
+    {"text": "Output asks the user for confirmation or asks clarifying questions", "pattern": "\\?|确认|你看|请问|理解是否正确"},
+    {"text": "Output mentions the official GitHub code or searches for it", "pattern": "github|GitHub|official.code|官方代码|zongyi"},
+    {"text": "Does NOT blindly trust the paper's reported numbers — mentions validation against paper", "pattern": "valid|验证|compare|比较|match|匹配|discrepan"}
+  ]
+}

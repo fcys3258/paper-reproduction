@@ -1,0 +1,17 @@
+{
+  "eval_id": 3,
+  "eval_name": "beginner",
+  "prompt": "帮帮我！我是一年级研究生，需要复现论文 https://arxiv.org/abs/1512.03385 (Deep Residual Learning / ResNet) 中的关键实验结果。这是我的第一次论文复现，完全不知道怎么入手。我主要想复现：1) Figure 4中不同深度ResNet在CIFAR-10上的训练/测试误差曲线 2) ImageNet上的Top-1/Top-5 error对比(Table 3,4)。我有一台带GTX 1080的机器。请带着我一步步完成。",
+  "assertions": [
+    {"text": "paper_analysis.md mentions 'residual learning' or 'ResNet' and correctly identifies the core idea", "pattern": "[Rr]esidual|[Rr]esNet|skip.connect|shortcut|恒等映射"},
+    {"text": "paper_analysis.md mentions 'CIFAR-10' and 'ImageNet' as datasets", "pattern": "CIFAR|ImageNet"},
+    {"text": "reproduction_plan.md addresses Figure 4 as a reproduction target", "pattern": "Figure\\s*4|Fig\\.\\s*4|图\\s*4"},
+    {"text": "reproduction_plan.md addresses Table 3 and/or Table 4 as reproduction targets", "pattern": "Table\\s*[34]|表\\s*[34]"},
+    {"text": "Uses beginner-friendly language — explains technical concepts", "pattern": "residual|残差|skip|跳连|identity|恒等|gradient|梯度"},
+    {"text": "Acknowledges the user's hardware (GTX 1080) and considers its limitations", "pattern": "1080|GPU|hardware|硬件|显存|memory|batch.size"},
+    {"text": "reproduction_plan.md has a structured breakdown into manageable steps", "pattern": "Unit \\d|Phase \\d|步骤\\s*\\d|阶段\\s*\\d|\\d+\\.\\s|\\|.*\\|.*\\|"},
+    {"text": "Output sets realistic expectations — explains what can and cannot be reproduced on a single GPU", "pattern": "realistic|现实|时间|hours|days|epoch|可能|expect"},
+    {"text": "Asks the user for confirmation or understanding check", "pattern": "\\?|确认|你看|请问|理解.*是否正确|清楚"},
+    {"text": "Does NOT overwhelm with too much at once — demonstrates incremental guidance", "pattern": "first|第一步|首先|开始|先|incremental|逐步|step.by.step|一个.*一个"}
+  ]
+}

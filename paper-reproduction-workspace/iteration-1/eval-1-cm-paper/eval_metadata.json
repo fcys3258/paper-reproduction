@@ -1,0 +1,16 @@
+{
+  "eval_id": 1,
+  "eval_name": "cm-paper",
+  "prompt": "请帮我复现这篇论文 https://arxiv.org/abs/1706.03762 (Attention Is All You Need)。我是计算数学方向的研究生，关注其中的数学结构和训练细节。我主要想理解和复现：1) Scaled Dot-Product Attention的具体实现 2) 训练过程中的loss曲线 3) Table 2中的BLEU分数对比。请一步步引导我完成复现。",
+  "assertions": [
+    {"text": "paper_analysis.md contains a 'Problem' or '问题' section header", "pattern": "Problem|问题|任务"},
+    {"text": "paper_analysis.md contains a 'Method' or '方法' section header", "pattern": "Method|方法|算法|架构|Architecture"},
+    {"text": "paper_analysis.md mentions 'Scaled Dot-Product Attention' or related attention mechanism", "pattern": "[Ss]caled [Dd]ot[- ][Pp]roduct|[Aa]ttention|[Mm]ulti[- ][Hh]ead"},
+    {"text": "paper_analysis.md mentions 'BLEU' as the evaluation metric", "pattern": "BLEU"},
+    {"text": "reproduction_plan.md contains numbered units or a markdown table of reproducible experiments", "pattern": "Unit \\d|##\\s+Unit|实验\\s*\\d|路段\\s*\\d|\\d+\\.\\s|\\|.*\\|.*\\|"},
+    {"text": "Output references at least one specific equation from the paper (Equation number)", "pattern": "[Ee]quation\\s*\\(?\\d|公式\\s*\\d|Eq\\.\\s*\\d"},
+    {"text": "Output asks the user for confirmation or input at least once", "pattern": "\\?|确认|你看|请问|理解.*是否正确|是否匹配"},
+    {"text": "Does NOT suggest implementing everything at once — demonstrates incremental approach", "pattern": "一步|incremental|一个.*一个|逐步|first|gradual|逐个"},
+    {"text": "Mentions specific hyperparameters (e.g., d_model=512, h=8, learning rate)", "pattern": "d_model|512|learning.rate|dropout|warmup|batch"}
+  ]
+}

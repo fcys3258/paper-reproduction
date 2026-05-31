@@ -1,0 +1,56 @@
+{
+  "assertions": [
+    {
+      "text": "paper_analysis.md mentions 'residual learning' or 'ResNet' and correctly identifies the core idea",
+      "passed": true,
+      "evidence": "Pattern '[Rr]esidual|[Rr]esNet|skip.connect|shortcut|恒等映射' found in outputs"
+    },
+    {
+      "text": "paper_analysis.md mentions 'CIFAR-10' and 'ImageNet' as datasets",
+      "passed": true,
+      "evidence": "Pattern 'CIFAR|ImageNet' found in outputs"
+    },
+    {
+      "text": "reproduction_plan.md addresses Figure 4 as a reproduction target",
+      "passed": true,
+      "evidence": "Pattern 'Figure\\s*4|Fig\\.\\s*4|图\\s*4' found in outputs"
+    },
+    {
+      "text": "reproduction_plan.md addresses Table 3 and/or Table 4 as reproduction targets",
+      "passed": true,
+      "evidence": "Pattern 'Table\\s*[34]|表\\s*[34]' found in outputs"
+    },
+    {
+      "text": "Uses beginner-friendly language — explains technical concepts",
+      "passed": true,
+      "evidence": "Pattern 'residual|残差|skip|跳连|identity|恒等|gradient|梯度' found in outputs"
+    },
+    {
+      "text": "Acknowledges the user's hardware (GTX 1080) and considers its limitations",
+      "passed": true,
+      "evidence": "Pattern '1080|GPU|hardware|硬件|显存|memory|batch.size' found in outputs"
+    },
+    {
+      "text": "reproduction_plan.md has a structured breakdown into manageable steps",
+      "passed": true,
+      "evidence": "Pattern 'Unit \\d|Phase \\d|步骤\\s*\\d|阶段\\s*\\d|\\d+\\.\\s|\\|.*\\|.*\\|' found in outputs"
+    },
+    {
+      "text": "Output sets realistic expectations — explains what can and cannot be reproduced on a single GPU",
+      "passed": true,
+      "evidence": "Pattern 'realistic|现实|时间|hours|days|epoch|可能|expect' found in outputs"
+    },
+    {
+      "text": "Asks the user for confirmation or understanding check",
+      "passed": true,
+      "evidence": "Pattern '\\?|确认|你看|请问|理解.*是否正确|清楚' found in outputs"
+    },
+    {
+      "text": "Does NOT overwhelm with too much at once — demonstrates incremental guidance",
+      "passed": true,
+      "evidence": "Pattern 'first|第一步|首先|开始|先|incremental|逐步|step.by.step|一个.*一个' found in outputs"
+    }
+  ],
+  "total_passed": 10,
+  "total": 10
+}
